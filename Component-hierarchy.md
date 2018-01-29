@@ -6,7 +6,7 @@
   - Footer
 ### Sessions Form
 * SessionFormController
- - Session Form
+  - Session Form
 
 ***
 
