@@ -1,4 +1,4 @@
-users
+### users
 
 | column name | data type | details
 | --- | --- |--- |
@@ -14,3 +14,17 @@ users
 | email | string | not null, indexed, unique | 
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* location_id references 'location table'
+
+
+### locations
+| column name | data type | details
+| --- | --- |--- |
+| id | integer | not null, primary key |
+| street | string | not null, indexed|
+| area | string | not null, indexed|
+| image_url | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+
