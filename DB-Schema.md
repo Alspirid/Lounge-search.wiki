@@ -43,6 +43,7 @@
 * host_id references users' through 'location
 * location_id references location
 
+### favorites
 | column name | data type | details
 | --- | --- |--- |
 | id | integer | not null, primary key |
@@ -54,4 +55,17 @@
 *  user_id references user
 * location_id references location
 
-reviews
+### reviews
+
+| column name | data type | details
+| --- | --- |--- |
+| id | integer | not null, primary key |
+| user_id | integer | not null, foreign key, indexed |
+| author_id | integer | not null, foreign key, indexed |
+| body | text | not null |
+| rating | integer | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* author_id references users
+* user_id references users
