@@ -27,4 +27,31 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+### bookins
+| column name | data type | details
+| --- | --- |--- |
+| id | integer | not null, primary key |
+| traveler_id | integer | not null, foreign key |
+| host_id | integer | not null, foreign key |
+| location_id | integer | not null, foreign key, indexed |
+| arrival | datetime | not null |
+| departure | datetime | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
+* traveler_id references users
+* host_id references users' through 'location
+* location_id references location
+
+| column name | data type | details
+| --- | --- |--- |
+| id | integer | not null, primary key |
+| user_id | integer | not null, foreign key, indexed |
+| location_id | integer | not null, foreign key, indexed |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+*  user_id references user
+* location_id references location
+
+reviews
