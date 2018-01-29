@@ -8,3 +8,7 @@ users
 | session_token | string | not null, indexed, unique |
 | d_birth | datetime | not null |
 | is_host | boolean | not null |
+| location_id | integer | not null, foreign key |
+| about_text| text | |
+| image_url | string | |
+| email | string | not null, indexed, unique | 
