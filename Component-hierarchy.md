@@ -1,4 +1,4 @@
 # Component hierarchy
 * App
-* 1. Navbar
+1. Navbar
 
