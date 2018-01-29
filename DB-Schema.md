@@ -12,3 +12,5 @@ users
 | about_text| text | |
 | image_url | string | |
 | email | string | not null, indexed, unique | 
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
