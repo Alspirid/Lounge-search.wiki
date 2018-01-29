@@ -7,7 +7,4 @@
 ### Sessions Form
 * SessionFormController
   - Session Form
-
-***
-
-##Dashboard
+###Dashboard
