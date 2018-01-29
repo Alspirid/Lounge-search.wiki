@@ -1,0 +1,1 @@
+![main page](https://raw.githubusercontent.com/Alspirid/Lounge-search/master/wireframes/main-page.png)
