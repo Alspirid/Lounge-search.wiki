@@ -6,3 +6,6 @@
 
 ### Host reviews
 ![Host details](https://github.com/Alspirid/Lounge-search/blob/master/wireframes/host-details.png)
+
+### User profile
+![User profile wireframe](https://github.com/Alspirid/Lounge-search/blob/master/wireframes/wireframe.png)
