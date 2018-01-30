@@ -10,5 +10,6 @@ Lounge-search, a Couchsurfing clone, is a social web application aimed to connec
 ### 5. Reviews (1 day)
 * Travelers can review spots and hosts and hosts can review their guests
 ### 6. User Profile (1 day)
-* Users have a private dashboard of locations or bookings
+* Travelers have their own profiles with historical reservations and reviews including actual reservations.
+* Hosts have have their own profiles.
 ### 7. A production README (0.5 days)
