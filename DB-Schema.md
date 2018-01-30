@@ -45,18 +45,6 @@
 * host_id references users' through 'location
 * location_id references location
 
-### favorites
-| column name | data type | details
-| --- | --- |--- |
-| id | integer | not null, primary key |
-| user_id | integer | not null, foreign key, indexed |
-| location_id | integer | not null, foreign key, indexed |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-
-*  user_id references user
-* location_id references location
-
 ### reviews
 
 | column name | data type | details
