@@ -19,11 +19,9 @@
 * GET /api/booking/:id - show page for a particular booking
 * PATCH /api/booking/:id - update booking
 
-Frontend Routes
+### Frontend Routes
 /login
 /signup
-/feed - chirp feed, homepage
-/users/:userId - user profile
-/chirps/new - create a chirp
-/chirps/:chirpId - chirp show
-/chirps/:chirpId/edit - update a chirp
+/locations/:id - chirp feed, homepage
+/profile
+/homepage
