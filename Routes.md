@@ -14,7 +14,7 @@
 ### Location
 * /api/locations/:id - information about specific location
 
-### Reservations
+### Booking
 * GET /api/booking/index - returns all bookings
 * GET /api/booking/:id - show page for a particular booking
 * PATCH /api/booking/:id - update booking
