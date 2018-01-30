@@ -23,6 +23,8 @@
 | id | integer | not null, primary key |
 | street | string | not null, indexed|
 | area | string | not null, indexed|
+| lat | float | not null, indexed |
+| lng | float | not null, indexed |
 | image_url | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
