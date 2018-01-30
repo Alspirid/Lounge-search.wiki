@@ -3,8 +3,8 @@ Lounge-search, a Couchsurfing clone, is a social web application aimed to connec
 ### 1. Hosting on Heroku (0.5 days)
 ### 2. New account creation, login, and guest/demo login (2 days)
 ### 3 . Location search (2 days)
-* Display a location on the map
 * Travelers search for spots typing a location name to see a list of available places to stay
+* Locations show page
 ### 4. Booking (2 days)
 * Travelers can make reservations, hosts can accept or decline them
 ### 5. Reviews (1 day)
@@ -13,3 +13,5 @@ Lounge-search, a Couchsurfing clone, is a social web application aimed to connec
 * Travelers have their own profiles with historical reservations and reviews including actual reservations.
 * Hosts have have their own profiles.
 ### 7. A production README (0.5 days)
+### 8. Bonus 
+* Display a location on the map
