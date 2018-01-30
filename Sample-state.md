@@ -43,13 +43,6 @@ entities: {
       departure: "2/20/2018",   
     }  
   },
-  favorites: {
-    1: {
-      id: 1,     
-      username: "John1",    
-      location_id: 13    
-    }
-  }
   reviews: {
     1: {
       user_id: 1,     
