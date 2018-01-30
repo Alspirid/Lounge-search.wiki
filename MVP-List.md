@@ -4,7 +4,7 @@ Lounge-search, a Couchsurfing clone, is a social web application aimed to connec
 ### 2. New account creation, login, and guest/demo login (2 days)
 ### 3 . Location search (2 days)
 * Travelers search for spots typing a location name to see a list of available places to stay
-* Locations show page
+* Location show page
 ### 4. Booking (2 days)
 * Travelers can make reservations, hosts can accept or decline them
 ### 5. Reviews (1 day)
