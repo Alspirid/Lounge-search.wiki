@@ -6,8 +6,8 @@ Lounge-search, a Couchsurfing clone, is a social web application aimed to connec
 * smooth/bug free navigation
 * adequate and appropriate seeds to demonstrate the feature
 ### 3 . Location search (2 days)
-* Travelers search for spots typing a location name to see a list of available places to stay
 * Location show page
+* Travelers search for spots typing a location name to see a list of available places to stay
 * adequate styling"
 * smooth/bug free navigation
 * adequate and appropriate seeds to demonstrate the feature
