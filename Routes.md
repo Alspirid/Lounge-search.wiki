@@ -22,6 +22,6 @@
 ### Frontend Routes
 /login
 /signup
-/locations/:id - chirp feed, homepage
+/locations/:id - location show, homepage
 /profile
 /homepage
