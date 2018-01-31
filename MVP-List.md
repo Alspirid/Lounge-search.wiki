@@ -30,3 +30,6 @@ Lounge-search, a Couchsurfing clone, is a social web application aimed to connec
 ### 7. A production README (0.5 days)
 ### 8. Bonus 
 * Display a location on the map
+* adequate styling"
+* smooth/bug free navigation
+* adequate and appropriate seeds to demonstrate the feature
