@@ -35,7 +35,6 @@
 | id | integer | not null, primary key |
 | traveler_id | integer | not null, foreign key |
 | host_id | integer | not null, foreign key |
-| location_id | integer | not null, foreign key, indexed |
 |accepted|string[accepted,denied,pending]||
 | arrival | datetime | not null |
 | departure | datetime | not null |
