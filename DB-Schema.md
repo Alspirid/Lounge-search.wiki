@@ -57,5 +57,6 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* author_id references users
-* location_id references users
+* author_id references users (author of the review)
+* user_id references users (reviewed user)
+* location_id references locations
