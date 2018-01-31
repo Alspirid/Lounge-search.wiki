@@ -51,6 +51,7 @@
 | --- | --- |--- |
 | id | integer | not null, primary key |
 | author_id | integer | not null, foreign key, indexed |
+| user_id | integer | not null, foreign key, indexed |
 | location_id | integer | not null, foreign key, indexed |
 | body | text | not null |
 | rating | integer | not null |
