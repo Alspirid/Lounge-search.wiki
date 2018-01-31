@@ -20,8 +20,8 @@
 * PATCH /api/booking/:id - update booking
 
 ### Frontend Routes
-/login
-/signup
-/locations/:id - location show
-/profile
-/homepage
+* /login
+* /signup
+* /locations/:id - location show
+* /profile
+* /homepage
