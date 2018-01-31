@@ -22,6 +22,6 @@
 ### Frontend Routes
 /login
 /signup
-/locations/:id - location show, homepage
+/locations/:id - location show
 /profile
 /homepage
