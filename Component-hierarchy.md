@@ -1,8 +1,9 @@
 # Component hierarchy
 * App
-  - Navbar
-  - Search
   - Main Page
+     - Navbar
+       - Search
+
   - Footer
 ### Sessions Form
 * SessionFormController
