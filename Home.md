@@ -1,1 +1,1 @@
-Welcome to the Lounge-search wiki!
+https://lounge-search.herokuapp.com/
