@@ -16,8 +16,6 @@ Lounge-search, a Couchsurfing clone, is a social web application aimed to connec
 * adequate styling"
 * smooth/bug free navigation
 * adequate and appropriate seeds to demonstrate the feature
-
-* adequate and appropriate seeds to demonstrate the feature
 ### 5. Booking (2 days)
 * Travelers can make reservations, hosts can accept or decline them
 * adequate styling"
